@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Recuerdos 💕</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #ffd6e8, #ffb6c1);
+      min-height: 100vh;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background: rgba(255,255,255,0.9);
+      backdrop-filter: blur(10px);
+    }
+
+    .navbar-brand {
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.8rem;
+      color: #e91e63 !important;
+    }
+
+    /* TITULO */
+    .title {
+      margin-top: 120px;
+      text-align: center;
+      color: #e91e63;
+    }
+
+    .title h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 4rem;
+    }
+
+    /* CARDS */
+    .memory-card {
+      border: none;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+      transition: transform 0.4s, box-shadow 0.4s;
+      height: 100%;
+    }
+
+    .memory-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.3);
+    }
+
+    .memory-card img {
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .card-title {
+      color: #e91e63;
+      font-weight: 600;
+    }
+
+    .btn-love {
+      background: linear-gradient(135deg, #ff4081, #ff80ab);
+      border: none;
+      color: white;
+      border-radius: 30px;
+      padding: 8px 20px;
+      transition: transform 0.3s;
+    }
+
+    .btn-love:hover {
+      transform: scale(1.1);
+      color: white;
+    }
+
+    footer {
+      margin-top: 80px;
+      padding: 25px;
+      text-align: center;
+      color: white;
+      background: rgba(255,255,255,0.25);
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Nuestro Museo ❤️</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="galeria.html">Galería</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- TITULO -->
+<div class="container title">
+  <h1>Algunos de Nuestros Recuerdos</h1>
+  <p>Cada imagen guarda un pedacito de nuestra historia 💕</p>
+</div>
+
+<!-- GALERIA CARDS -->
+<div class="container mt-5">
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card memory-card">
+        <img src="galeriaAng (5).jpeg" class="card-img-top" alt="Recuerdo 1">
+        <div class="card-body">
+          <h5 class="card-title">Nuestro primer recuerdo</h5>
+          <p class="card-text">Nuestra primera salida oficial.</p>
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card memory-card">
+        <img src="galeriaAng (7).jpeg" class="card-img-top" alt="Recuerdo 2">
+        <div class="card-body">
+          <h5 class="card-title">Un momento inolvidable</h5>
+          <p class="card-text">El dia que nuestra historia como novios empezó</p>
+       
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card memory-card">
+        <img src="galeriaAng (6).jpeg" class="card-img-top" alt="Recuerdo 3">
+        <div class="card-body">
+          <h5 class="card-title">Primer Halloween</h5>
+          <p class="card-text">Nuestrp primer disfraz juntos</p>
+          
+        </div>
+      </div>
+    </div>
+
+       <!-- CARD 3 -->
+       <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (8).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">El museo turbio</h5>
+            <p class="card-text">La primera vez que fuimos juntos al museo</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (9).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Primera navidad</h5>
+            <p class="card-text">La primera navidad que pase con los chacon</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (10).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Parque de diversiones</h5>
+            <p class="card-text">Cuando fuimos al parque y estuvo hermoso</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (11).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Citas</h5>
+            <p class="card-text">Una muestra de nuestra clasicas citas de sabado</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (12).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Nuestro carro</h5>
+            <p class="card-text">El transporte oficial de nosotros (foto en bus)</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (13).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Galletas navideñas</h5>
+            <p class="card-text">Cuando decoramos una deliciosas galletas de navida</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="playaV.jpg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Viaje a la playa</h5>
+            <p class="card-text">Nuestra primera vez viajando a la playa</p>
+            
+          </div>
+        </div>
+      </div>
+
+      
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (16).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">La granja</h5>
+            <p class="card-text">Un hermoso recuerdo del paseo a la granja</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (15).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Picnic</h5>
+            <p class="card-text">Un picnic hermoso lleno de amor</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (17).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">El lago</h5>
+            <p class="card-text">Cuando conocistes el lago que siempre quise enseñarte</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (18).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Comida</h5>
+            <p class="card-text">Una de nuestras comidas obesas juntos</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (19).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Baile </h5>
+            <p class="card-text">Cuando estabas hermosa como una princesa y yo elegante para ti</p>
+            
+          </div>
+        </div>
+      </div>
+
+      
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (3).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Comiendo y paseando</h5>
+            <p class="card-text">Una de las muchas salidas asi, esta fue mi favorita</p>
+            
+          </div>
+        </div>
+      </div>
+
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (1).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Foto llena de arte</h5>
+            <p class="card-text">Cuando nos ponemos artisticos salen fotos hermosas</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (2).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">Segundo halloween</h5>
+            <p class="card-text">El halloween que nos hizo sentir especiales</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card memory-card">
+          <img src="galeriaAng (4).jpeg" class="card-img-top" alt="Recuerdo 3">
+          <div class="card-body">
+            <h5 class="card-title">El mejor cumpleaños</h5>
+            <p class="card-text">Mi recuerdo reciente favorito, gracias por esta vida hermosa</p>
+            
+          </div>
+        </div>
+      </div>
+
+
+      
+
+
+  </div>
+</div>
+
+<footer>
+  Hecho con amor infinito 💖
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
